@@ -1,0 +1,389 @@
+{
+  "questions": [
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "less dense than water",
+            "lower density than water",
+            "not as dense as water"
+          ],
+          "description": "ice is less dense than liquid water",
+          "id": "Q1C1",
+          "points": 2,
+          "weak_of": [
+            "lighter than water"
+          ]
+        },
+        {
+          "any_of": [
+            "open crystal lattice",
+            "hydrogen bonds hold the molecules apart",
+            "molecules are spaced further apart"
+          ],
+          "description": "the open hydrogen-bonded structure of ice",
+          "id": "Q1C2",
+          "points": 2,
+          "weak_of": []
+        },
+        {
+          "any_of": [
+            "so it floats",
+            "it stays on the surface"
+          ],
+          "description": "and so it floats",
+          "id": "Q1C3",
+          "points": 1,
+          "weak_of": []
+        }
+      ],
+      "id": "Q1",
+      "prompt": "Explain why ice floats on water."
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "light travels faster than sound",
+            "light is much faster than sound"
+          ],
+          "description": "light travels much faster than sound",
+          "id": "Q2C1",
+          "points": 2,
+          "weak_of": [
+            "light is quicker than sound"
+          ]
+        },
+        {
+          "any_of": [
+            "sound travels about 343 metres per second",
+            "light travels about 300 million metres per second"
+          ],
+          "description": "the actual speeds",
+          "id": "Q2C2",
+          "points": 2,
+          "weak_of": []
+        },
+        {
+          "any_of": [
+            "so the flash arrives first",
+            "the sound arrives later"
+          ],
+          "description": "so the flash arrives first",
+          "id": "Q2C3",
+          "points": 1,
+          "weak_of": []
+        }
+      ],
+      "id": "Q2",
+      "prompt": "Why do you see lightning before you hear thunder?"
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "carbon dioxide and water"
+          ],
+          "description": "the inputs",
+          "id": "Q3C1",
+          "points": 2,
+          "weak_of": [
+            "air and water"
+          ]
+        },
+        {
+          "any_of": [
+            "energy from sunlight",
+            "light energy from the sun"
+          ],
+          "description": "the energy source",
+          "id": "Q3C2",
+          "points": 2,
+          "weak_of": []
+        },
+        {
+          "any_of": [
+            "glucose and oxygen",
+            "sugar and oxygen"
+          ],
+          "description": "the outputs",
+          "id": "Q3C3",
+          "points": 2,
+          "weak_of": []
+        }
+      ],
+      "id": "Q3",
+      "prompt": "Describe what happens in photosynthesis."
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "metal is a better conductor of heat",
+            "metal conducts heat away from your hand faster"
+          ],
+          "description": "metal conducts heat away from the hand faster",
+          "id": "Q4C1",
+          "points": 3,
+          "weak_of": [
+            "heat moves out of your hand quickly"
+          ]
+        },
+        {
+          "any_of": [
+            "they are both at the same temperature",
+            "the temperature is the same for both"
+          ],
+          "description": "both are at the same temperature",
+          "id": "Q4C2",
+          "points": 2,
+          "weak_of": []
+        }
+      ],
+      "id": "Q4",
+      "prompt": "A metal spoon and a wooden spoon are in the same drawer. Why does the metal one feel colder?"
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "the earth is tilted on its axis",
+            "the axis of the earth is tilted"
+          ],
+          "description": "the tilt of the earth's axis",
+          "id": "Q5C1",
+          "points": 3,
+          "weak_of": [
+            "the earth leans over"
+          ]
+        },
+        {
+          "any_of": [
+            "distance from the sun is not the cause",
+            "it is not because of the distance from the sun"
+          ],
+          "description": "not the distance from the sun",
+          "id": "Q5C2",
+          "points": 2,
+          "weak_of": []
+        }
+      ],
+      "id": "Q5",
+      "prompt": "What causes the seasons?"
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "rubbing transfers electrons to the balloon",
+            "it becomes negatively charged"
+          ],
+          "description": "the balloon gains electrons and a negative charge",
+          "id": "Q6C1",
+          "points": 2,
+          "weak_of": [
+            "it gets static on it"
+          ]
+        },
+        {
+          "any_of": [
+            "induces an opposite charge in the wall",
+            "it pushes electrons away leaving a positive surface"
+          ],
+          "description": "it induces the opposite charge in the wall",
+          "id": "Q6C2",
+          "points": 2,
+          "weak_of": []
+        },
+        {
+          "any_of": [
+            "opposite charges attract"
+          ],
+          "description": "opposite charges attract",
+          "id": "Q6C3",
+          "points": 1,
+          "weak_of": []
+        }
+      ],
+      "id": "Q6",
+      "prompt": "Why does a balloon stick to a wall after you rub it on your hair?"
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "blue light scatters more than red light",
+            "shorter wavelengths are scattered more by the air"
+          ],
+          "description": "short wavelengths scatter more",
+          "id": "Q7C1",
+          "points": 3,
+          "weak_of": [
+            "blue bounces around more"
+          ]
+        },
+        {
+          "any_of": [
+            "scattered blue light reaches your eyes from every direction"
+          ],
+          "description": "so it reaches the eye from every direction",
+          "id": "Q7C2",
+          "points": 2,
+          "weak_of": []
+        }
+      ],
+      "id": "Q7",
+      "prompt": "Why is the sky blue?"
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "the gravitational pull of the moon",
+            "the moon's gravity pulls on the ocean"
+          ],
+          "description": "the moon's gravitational pull on the ocean",
+          "id": "Q8C1",
+          "points": 3,
+          "weak_of": [
+            "the moon pulls the sea"
+          ]
+        },
+        {
+          "any_of": [
+            "there are two bulges so there are two high tides a day"
+          ],
+          "description": "two bulges, two high tides a day",
+          "id": "Q8C2",
+          "points": 2,
+          "weak_of": []
+        }
+      ],
+      "id": "Q8",
+      "prompt": "Why does the sea have tides?"
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "the rider steers into the lean to correct it",
+            "steering into the fall moves the wheels back under the centre of mass"
+          ],
+          "description": "steering into the lean recovers the balance",
+          "id": "Q9C1",
+          "points": 3,
+          "weak_of": [
+            "you balance it by turning"
+          ]
+        },
+        {
+          "any_of": [
+            "gyroscopic effect alone is not enough to explain it"
+          ],
+          "description": "the gyroscopic effect is not the whole story",
+          "id": "Q9C2",
+          "points": 2,
+          "weak_of": []
+        }
+      ],
+      "id": "Q9",
+      "prompt": "Why does a moving bicycle stay upright when a stationary one falls over?"
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "mass is the amount of matter in an object"
+          ],
+          "description": "mass is the quantity of matter",
+          "id": "Q10C1",
+          "points": 2,
+          "weak_of": []
+        },
+        {
+          "any_of": [
+            "weight is the force of gravity on that mass"
+          ],
+          "description": "weight is the gravitational force on that mass",
+          "id": "Q10C2",
+          "points": 2,
+          "weak_of": [
+            "weight is how heavy it is"
+          ]
+        },
+        {
+          "any_of": [
+            "mass is measured in kilograms and weight in newtons"
+          ],
+          "description": "different units",
+          "id": "Q10C3",
+          "points": 1,
+          "weak_of": []
+        }
+      ],
+      "id": "Q10",
+      "prompt": "What is the difference between mass and weight?"
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "yeast produces carbon dioxide"
+          ],
+          "description": "yeast produces carbon dioxide",
+          "id": "Q11C1",
+          "points": 2,
+          "weak_of": [
+            "the yeast makes gas"
+          ]
+        },
+        {
+          "any_of": [
+            "gluten traps the gas in the dough"
+          ],
+          "description": "gluten traps the gas",
+          "id": "Q11C2",
+          "points": 2,
+          "weak_of": []
+        },
+        {
+          "any_of": [
+            "the heat of the oven expands the gas"
+          ],
+          "description": "the oven expands it further",
+          "id": "Q11C3",
+          "points": 1,
+          "weak_of": []
+        }
+      ],
+      "id": "Q11",
+      "prompt": "Why does bread dough rise?"
+    },
+    {
+      "criteria": [
+        {
+          "any_of": [
+            "half the moon is always lit by the sun"
+          ],
+          "description": "half of it is always lit",
+          "id": "Q12C1",
+          "points": 2,
+          "weak_of": []
+        },
+        {
+          "any_of": [
+            "we see different fractions of the lit half as it orbits the earth"
+          ],
+          "description": "we see a changing fraction of the lit half",
+          "id": "Q12C2",
+          "points": 3,
+          "weak_of": [
+            "the angle changes as it goes round"
+          ]
+        }
+      ],
+      "id": "Q12",
+      "prompt": "Why does the moon go through phases?"
+    }
+  ]
+}

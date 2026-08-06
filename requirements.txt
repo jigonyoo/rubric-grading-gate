@@ -1,0 +1,5 @@
+# Zero runtime dependencies — pure standard library (json, re, math, random).
+# The demo, the gate, and CI run offline with no model and no keys.
+#
+# Dev / CI only:
+pytest>=7.4
