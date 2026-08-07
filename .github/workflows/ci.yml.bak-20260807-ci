@@ -1,0 +1,33 @@
+name: grading-gate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Grading tests
+        run: pytest -q
+      - name: Fixtures are reproducible from the generator
+        run: |
+          python scripts/make_data.py
+          git diff --exit-code -- data/*.json || (echo "::error::generated fixtures drifted"; exit 1)
+      - name: A clean batch is released whole
+        run: |
+          python -m rubric_grading_gate.run --rubric data/rubric.json \
+            --responses data/responses_clean.json --key data/key_clean.json
+      - name: The classroom batch is held for review
+        run: |
+          if python -m rubric_grading_gate.run --rubric data/rubric.json \
+               --responses data/responses.json --key data/key.json; then
+            echo "::error::the damaged batch cleared the gate — the gate is blind"; exit 1
+          else
+            echo "ok: damaged batch correctly held"
+          fi

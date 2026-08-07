@@ -1,5 +1,7 @@
 # rubric-grading-gate
 
+[![CI](https://github.com/jigonyoo/rubric-grading-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/jigonyoo/rubric-grading-gate/actions/workflows/ci.yml)
+
 **A release gate for automatically-marked answer sheets.** It grades against the rubric, then decides which of those grades are *supported* well enough to reach a student and which have to go in front of a teacher first — and it can name the reason, the criterion, and the words on the page for every single one it holds.
 
 > Runs offline. The demo and the gate use the **standard library only** — no model, no keys, no network, zero runtime dependencies. (CI installs pytest; nothing else.)

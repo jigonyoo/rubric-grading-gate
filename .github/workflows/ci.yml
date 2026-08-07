@@ -31,3 +31,13 @@ jobs:
           else
             echo "ok: damaged batch correctly held"
           fi
+      - name: Docker image builds, and the gate behaves the same inside it
+        run: |
+          docker build -t rubric-grading-gate:ci .
+          echo "--- clean batch must PASS inside the image (exit 0) ---"
+          docker run --rm --network none rubric-grading-gate:ci python -m rubric_grading_gate.run --rubric data/rubric.json --responses data/responses_clean.json --key data/key_clean.json
+          echo "--- damaged batch must be BLOCKED inside the image (non-zero) ---"
+          if docker run --rm --network none rubric-grading-gate:ci python -m rubric_grading_gate.run --rubric data/rubric.json --responses data/responses.json --key data/key.json; then
+            echo "FAIL: the gate passed a fixture it must block"; exit 1
+          fi
+          echo "OK: image builds, runs with no network, and both gate outcomes hold"
